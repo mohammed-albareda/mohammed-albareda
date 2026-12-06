@@ -1,0 +1,17 @@
+GitHub profile package
+
+Upload these three files to the root of your special profile repository:
+- README.md
+- profile-banner.png
+- profile-banner.svg (optional source/editable vector)
+
+Repository:
+https://github.com/mohammed-albareda/mohammed-albareda
+
+On GitHub:
+1. Open the repository.
+2. Choose Add file > Upload files.
+3. Upload README.md and profile-banner.png (you may include profile-banner.svg too).
+4. Commit the changes to the main branch.
+
+The README displays profile-banner.png from the repository root.

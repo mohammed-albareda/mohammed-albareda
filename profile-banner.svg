@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="440" viewBox="0 0 1600 440">
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#050B18"/>
+    <stop offset="0.55" stop-color="#071A31"/>
+    <stop offset="1" stop-color="#081126"/>
+  </linearGradient>
+  <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="#00D4FF"/>
+    <stop offset="0.5" stop-color="#367BFF"/>
+    <stop offset="1" stop-color="#9A5BFF"/>
+  </linearGradient>
+  <linearGradient id="panel" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#102B49" stop-opacity=".88"/>
+    <stop offset="1" stop-color="#09172B" stop-opacity=".28"/>
+  </linearGradient>
+  <filter id="glow" x="-60%" y="-60%" width="220%" height="220%">
+    <feGaussianBlur stdDeviation="7" result="b"/>
+    <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+  </filter>
+  <pattern id="grid" width="42" height="42" patternUnits="userSpaceOnUse">
+    <path d="M42 0H0V42" fill="none" stroke="#2B6A9D" stroke-opacity=".17" stroke-width="1"/>
+  </pattern>
+</defs>
+<rect width="1600" height="440" rx="28" fill="url(#bg)"/>
+<rect width="1600" height="440" rx="28" fill="url(#grid)"/>
+<path d="M0 345 C250 280 400 420 650 350 S1100 280 1600 350" fill="none" stroke="url(#accent)" stroke-opacity=".5" stroke-width="2"/>
+<path d="M0 365 C250 300 420 440 680 370 S1130 300 1600 370" fill="none" stroke="#00D4FF" stroke-opacity=".12" stroke-width="18" filter="url(#glow)"/>
+<rect x="42" y="42" width="1516" height="356" rx="24" fill="url(#panel)" stroke="#1C6A9D" stroke-opacity=".75" stroke-width="2"/>
+<rect x="64" y="64" width="8" height="310" rx="4" fill="url(#accent)" filter="url(#glow)"/>
+<!-- decorative network -->
+<g stroke="#25C8FF" stroke-opacity=".55" stroke-width="2" fill="none">
+  <path d="M1260 108L1350 68L1452 116L1492 210L1402 276L1294 238L1260 108Z"/>
+  <path d="M1350 68L1402 276M1260 108L1492 210M1294 238L1452 116"/>
+  <path d="M1185 185L1260 108M1185 185L1294 238"/>
+</g>
+<g fill="#54D8FF" filter="url(#glow)">
+  <circle cx="1260" cy="108" r="6"/><circle cx="1350" cy="68" r="6"/>
+  <circle cx="1452" cy="116" r="6"/><circle cx="1492" cy="210" r="6"/>
+  <circle cx="1402" cy="276" r="6"/><circle cx="1294" cy="238" r="6"/>
+  <circle cx="1185" cy="185" r="5"/>
+</g>
+<!-- shield -->
+<g transform="translate(1370 135)" filter="url(#glow)">
+  <path d="M0 -54 L48 -36 L43 13 C38 48 13 68 0 76 C-13 68 -38 48 -43 13 L-48 -36 Z"
+        fill="#0A2440" stroke="#36CFFF" stroke-width="4"/>
+  <path d="M0 -30 L25 -20 L22 10 C19 31 6 42 0 47 C-6 42 -19 31 -22 10 L-25 -20 Z"
+        fill="none" stroke="#83E8FF" stroke-width="3"/>
+  <path d="M-13 2L-3 13L17 -10" fill="none" stroke="#83E8FF" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<text x="112" y="142" fill="#70E5FF" font-family="Segoe UI, Arial, sans-serif" font-size="19" font-weight="700" letter-spacing="5">CYBERSECURITY • SECURITY OPERATIONS • RESEARCH</text>
+<text x="110" y="218" fill="#F4FAFF" font-family="Segoe UI, Arial, sans-serif" font-size="51" font-weight="800">MOHAMMED AMEEN SALEH</text>
+<text x="110" y="276" fill="#F4FAFF" font-family="Segoe UI, Arial, sans-serif" font-size="51" font-weight="800">AL-BAREDA</text>
+<rect x="112" y="302" width="660" height="3" rx="2" fill="url(#accent)"/>
+<text x="112" y="344" fill="#B9D8F2" font-family="Segoe UI, Arial, sans-serif" font-size="21" letter-spacing="2">SOC ANALYST TRAINEE  |  DIGITAL FORENSICS  |  NETWORK DEFENSE</text>
+<text x="112" y="375" fill="#7FAACB" font-family="Segoe UI, Arial, sans-serif" font-size="16" letter-spacing="3">SANA'A UNIVERSITY • YEMEN</text>
+<text x="1530" y="366" text-anchor="end" fill="#4D9EC6" font-family="Segoe UI, Arial, sans-serif" font-size="13" letter-spacing="2">BUILD • INVESTIGATE • DEFEND</text>
+</svg>
