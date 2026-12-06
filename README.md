@@ -10,6 +10,7 @@ Python Automation**
 [![GitHub](https://img.shields.io/badge/GitHub-mohammed--albareda-181717?style=for-the-badge&logo=github)](https://github.com/mohammed-albareda)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/Mohammed-Albareda)
 [![Email](https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:mohmmedas2004@gmail.com)
+[![Phone](https://img.shields.io/badge/Phone-%2B967775503801-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](tel:+967775503801)
 [![Location](https://img.shields.io/badge/Location-Sana'a%2C%20Yemen-2E8B57?style=for-the-badge)](https://www.google.com/maps/search/?api=1&query=Sana%27a%2C%20Yemen)
 
 </div>
@@ -25,12 +26,14 @@ software development**.
 
 I build Python and software projects, conduct authorized security
 experiments, analyze digital evidence, and document technical findings.
-I am particularly interested in investigating suspicious activity,
+I have foundational, developing experience in Red Team concepts through
+authorized labs, alongside hands-on Blue Team/SOC practice. I am
+particularly interested in investigating suspicious activity,
 correlating events across systems, and turning logs and network evidence
 into clear incident reports.
 
 - 🎓 **Education:** B.Sc. in Cybersecurity, Sana’a University (expected
-  2027)
+  2027) 
 - 🛡️ **Career focus:** SOC operations, incident response, threat
   analysis, and defensive security
 - 💻 **Development:** Python, C++, C#, Flask, FastAPI, and desktop
@@ -76,6 +79,10 @@ as the project develops.
   API behavior, and reverse-engineering fundamentals.
 - **Secure Development:** Python automation, application-security
   concepts, input validation, and secure design.
+- **Red Team Fundamentals:** Introductory hands-on practice in authorized
+  labs covering web-security testing concepts, vulnerability identification,
+  XSS, IDOR, and session-security fundamentals. I am actively developing
+  this skill area and do not present myself as an experienced penetration tester.
 - **Applied AI:** Phishing detection, computer-vision experiments, and
   explainable security research.
 
@@ -223,6 +230,20 @@ Biometric processing requires informed consent and privacy safeguards.
 SQLite  
 [Repository](https://github.com/mohammed-albareda/-Next-Gen-Face-Intelligence-)
 
+### 12. Hotel Management System — Secure Hotel Operations Platform
+
+A full-stack hotel-management project documented around an Arabic
+administrative web interface, an Android guest application, and a REST
+API. The documented scope includes room and booking management, customer
+records, payments, role-based access, audit logging, OTP verification,
+JWT-based API authentication, monitoring, and backup workflows.
+
+**Documented stack:** Python · Flask · SQLAlchemy · SQLite/PostgreSQL ·
+Java (Android) · Retrofit · REST API · JWT
+
+**Security topics:** Role-Based Access Control (RBAC) · Password hashing
+· OTP · Audit logs · Input validation · API protection
+
 ## Research & Publications
 
 ### 1. An Analytical Framework for Wi-Fi Network Attacks and Protection Techniques
@@ -326,6 +347,9 @@ guaranteed production detection rates.*
 
 - **International Training of Trainers (TOT) Certificate.**
 - **Diploma in Financial Accounting.**
+- **Certificate of Appreciation —** recognition from the Technical
+  Administration for contributions to improving the security and
+  efficiency of a school information system.
 
 ### Other Training and Qualifications
 
@@ -361,21 +385,25 @@ Expected graduation: **2027**
 <img
 src="https://github-readme-stats.vercel.app/api?username=mohammed-albareda&amp;show_icons=true&amp;hide_border=true&amp;theme=tokyonight&amp;rank_icon=github"
 alt="GitHub Stats" />
-<figcaption aria-hidden="true">GitHub Stats</figcaption>
+<figcaption aria-hidden="true">
+GitHub Stats
+</figcaption>
 </figure>
-
 <figure>
 <img
 src="https://github-readme-stats.vercel.app/api/top-langs/?username=mohammed-albareda&amp;layout=compact&amp;hide_border=true&amp;theme=tokyonight"
 alt="Top Languages" />
-<figcaption aria-hidden="true">Top Languages</figcaption>
+<figcaption aria-hidden="true">
+Top Languages
+</figcaption>
 </figure>
-
 <figure>
 <img
 src="https://streak-stats.demolab.com?user=mohammed-albareda&amp;theme=tokyonight&amp;hide_border=true"
 alt="GitHub Streak" />
-<figcaption aria-hidden="true">GitHub Streak</figcaption>
+<figcaption aria-hidden="true">
+GitHub Streak
+</figcaption>
 </figure>
 
 </div>
@@ -391,6 +419,7 @@ development.
 - **LinkedIn:** [Mohammed
   Al-Bareda](https://www.linkedin.com/in/Mohammed-Albareda)
 - **Email:** <mohmmedas2004@gmail.com>
+- **Phone / WhatsApp:** [+967 775 503 801](tel:+967775503801)
 - **Location:** Sana’a, Yemen
 
 <div align="center">
